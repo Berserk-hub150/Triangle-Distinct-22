@@ -1,0 +1,8 @@
+'TD22.witnessA' depends on axioms: [propext]
+'TD22.witnessB' depends on axioms: [propext]
+'TD22.distinctEdge' depends on axioms: [propext]
+'TD22.existence' depends on axioms: [propext]
+'TD22.admissibleA' depends on axioms: [propext]
+'TD22.admissibleB' depends on axioms: [propext]
+'TD22.order22' depends on axioms: [propext]
+'TD22.strictInequalityFalse' depends on axioms: [propext]
